@@ -8,6 +8,7 @@
 - `content/ruby.txt` … 用語の読み。`node tools/ruby.mjs` で `public/ruby.json` を作り、ルビの抜けも検査する
 - `tools/build.mjs` … 元データを統合・軽量化して `public/*.glb` と `public/data.json` を作る
 - `public/` … 配信するアプリ本体。最初に骨(目・耳を含む)と筋肉を読み、`organs.glb` は内臓を開いたときだけ読む
+- `public/icon.svg` … アイコンの元。`icon-*.png` はここから書き出したもの(`icon-mask.png` は丸く切り抜く機種用)
 
 ## 再ビルド
 次の3つを同じフォルダーに clone し、`npm i && SRC=<フォルダー> npm run build:models`
