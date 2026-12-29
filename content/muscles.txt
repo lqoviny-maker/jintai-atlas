@@ -1,0 +1,145 @@
+# id|mesh名(カンマ)|日本語|かな|部位|グループ|起始|停止|神経|作用|日常での役割|発達のさせ方|主な種目 / 補助種目|起始の骨|停止の骨
+frontalis|frontalis|前頭筋|ぜんとうきん|head|表情筋|帽状腱膜|眉の皮膚|顔面神経|眉を上げ、額に横じわを作る|驚いた表情を作る。|表情を大きく動かすことで使われる。肥大を狙う筋肉ではない。|face||
+orbocul|orbital part of orbicularis oculi,palpebral part of orbicularis oculi|眼輪筋|がんりんきん|head|表情筋|眼窩の内側縁、内側眼瞼靱帯|目の周囲の皮膚、瞼板|顔面神経|目を閉じる|まばたきで涙を広げ、目を守る。笑ったときの目元を作る。|強く閉じてから大きく開く動きで使われる。|face|maxilla frontal|
+corrugator|corrugator supercilii|皺眉筋|しゅうびきん|head|表情筋|前頭骨(眉間)|眉の中央の皮膚|顔面神経|眉を内側に寄せる|まぶしいときや考え込むときの縦じわを作る。|鍛えるより、眉間の力を抜く習慣が役立つ。|face|frontal|
+procerus|procerus|鼻根筋|びこんきん|head|表情筋|鼻骨|眉間の皮膚|顔面神経|眉間の皮膚を引き下げる|鼻の付け根に横じわを作る。|表情の動きで使われる。|face|nasal|
+nasalis|nasalis|鼻筋|びきん|head|表情筋|上顎骨|鼻背の腱膜、鼻翼|顔面神経|鼻孔を狭める・広げる|鼻をふくらませて呼吸を助ける。|鼻から深く吸う動きで使われる。|face|maxilla|
+levlabii|levator labii superioris|上唇挙筋|じょうしんきょきん|head|表情筋|眼窩下縁(上顎骨)|上唇|顔面神経|上唇を引き上げる|歯を見せて笑う、発音する。|大きく「い」と発音する動きで使われる。|face|maxilla|
+zygmaj|zygomaticus major|大頬骨筋|だいきょうこつきん|head|表情筋|頬骨|口角|顔面神経|口角を上外側へ引き上げる|笑顔を作る主役。|口角を上げたまま5秒止める。|face|zygomatic|
+zygmin|zygomaticus minor|小頬骨筋|しょうきょうこつきん|head|表情筋|頬骨|上唇|顔面神経|上唇を上外側へ引く|笑顔のとき上唇を持ち上げる。|口角と上唇を同時に上げる。|face|zygomatic|
+orboris|orbicularis oris|口輪筋|こうりんきん|head|表情筋|口の周囲の筋、上顎骨・下顎骨|口唇の皮膚と粘膜|顔面神経|口を閉じる、すぼめる|食べ物をこぼさない、笛を吹く、発音する。|唇をすぼめて「う」、結んで「ん」を繰り返す。|face|maxilla mandible|
+risorius|risorius|笑筋|しょうきん|head|表情筋|咬筋・耳下腺の筋膜|口角|顔面神経|口角を横へ引く|えくぼを作ることがある。|「い」の口で横に引く。|face||
+depang|depressor anguli oris|口角下制筋|こうかくかせいきん|head|表情筋|下顎骨下縁|口角|顔面神経|口角を引き下げる|不満や悲しみの表情を作る。|鍛えるより、力を抜くことが大切。|face|mandible|
+deplab|depressor labii inferioris|下唇下制筋|かしんかせいきん|head|表情筋|下顎骨|下唇|顔面神経|下唇を引き下げる|下の歯を見せる、発音する。|「え」「い」の発音で使われる。|face|mandible|
+mentalis|mentalis|オトガイ筋|おとがいきん|head|表情筋|下顎骨(切歯の下)|あごの皮膚|顔面神経|下唇を突き出し、あごにしわを作る|口をしっかり閉じるのを助ける。|口を閉じて舌を上あごにつける姿勢で、使いすぎを防げる。|face|mandible|
+temporalis|temporalis|側頭筋|そくとうきん|head|咀嚼筋|側頭窩|下顎骨の筋突起|下顎神経(三叉神経)|下顎を引き上げて閉じ、後ろへ引く|噛む。こめかみに触れて噛むと動きがわかる。|よく噛む食事で使われる。食いしばりでこると頭痛の一因になる。|chew|parietal temporal frontal|mandible
+masseter|deep part of masseter,superficial part of masseter|咬筋|こうきん|head|咀嚼筋|頬骨弓|下顎角の外面|下顎神経(三叉神経)|下顎を強く引き上げる|奥歯で噛む。面積あたりの力が非常に強い。|硬めの物をよく噛むと発達する。エラが張る原因にもなる。|chew|zygomatic|mandible
+medptery|medial pterygoid|内側翼突筋|ないそくよくとつきん|head|咀嚼筋|蝶形骨の翼状突起|下顎角の内面|下顎神経(三叉神経)|下顎を引き上げ、横にずらす|食べ物をすりつぶす。|左右均等に噛むことで使われる。|chew|sphenoid|mandible
+latptery|inferior head of lateral pterygoid,superior head of lateral pterygoid|外側翼突筋|がいそくよくとつきん|head|咀嚼筋|蝶形骨|下顎頭、顎関節の関節円板|下顎神経(三叉神経)|下顎を前に出し、口を開く|口を開ける最初の動きを担う。|無理に鍛えない。顎関節症では負担を減らす。|chew|sphenoid|mandible
+scm|sternocleidomastoid|胸鎖乳突筋|きょうさにゅうとつきん|neck|首の筋|胸骨柄、鎖骨の内側|側頭骨の乳様突起|副神経、頸神経|片側で顔を反対側へ向け、両側で頭を前に曲げる|振り向く、枕から頭を上げる。首すじに浮き出る筋。|仰向けで頭を浮かせる、手の抵抗に耐える運動で発達する。|neckiso|manubrium clavicle|temporal occipital
+infrahyoid|omohyoid,sternohyoid,sternothyroid,thyrohyoid|舌骨下筋群|ぜっこつかきんぐん|neck|首の筋|胸骨、甲状軟骨、肩甲骨|舌骨、甲状軟骨|頸神経ワナ|舌骨と喉頭を引き下げる|飲み込む、声を出す動きを支える。|飲み込みや発声の練習で使われる。|chintuck|manubrium scapula|hyoid
+suprahyoid|digastric,mylohyoid,stylohyoid,geniohyoid|舌骨上筋群|ぜっこつじょうきんぐん|neck|首の筋|下顎骨、側頭骨|舌骨|三叉神経、顔面神経、舌下神経|舌骨を引き上げ、口を開く|飲み込むときに喉を引き上げる。|仰向けで頭だけ上げてつま先を見る運動が、飲み込みの訓練に使われる。|neckiso|mandible temporal|hyoid
+scalene|scalenus anterior,scalenus medius,scalenus posterior|斜角筋(前・中・後)|しゃかくきん|neck|首の筋|頸椎の横突起|第1・第2肋骨|頸神経|首を横に曲げ、肋骨を引き上げる|深く息を吸うのを助ける。前・中斜角筋の間を腕の神経が通る。|首の横抵抗運動で発達。こりやすいのでストレッチも行う。|neckiso / breath|cervical|ribs
+deepneck|longus capitis,superior oblique part of longus colli,inferior oblique part of longus colli,vertical intermediate part of longus colli|頸長筋・頭長筋|けいちょうきん とうちょうきん|neck|首の深層筋|頸椎・上位胸椎の前面|環椎・頸椎、後頭骨の底|頸神経|首を前に曲げ、頸椎を前から支える|頭を正しい位置に保つ「首のインナーマッスル」。|あごを水平に引く運動で働く。|chintuck|cervical thoracic|cervical occipital
+levscap|levator scapulae|肩甲挙筋|けんこうきょきん|neck|肩甲骨の筋|第1〜4頸椎の横突起|肩甲骨の上角|肩甲背神経、頸神経|肩甲骨を引き上げる|荷物を肩にかける。肩こりの代表的な筋。|肩をすくめる運動で発達する。|shrug / row|cervical|scapula
+suboccip|obliquus capitis inferior,obliquus capitis superior,rectus capitis posterior major,rectus capitis posterior minor|後頭下筋群|こうとうかきんぐん|neck|首の深層筋|環椎、軸椎|後頭骨、環椎|後頭下神経|頭を反らし、細かく回す|目の動きに合わせて頭の位置を微調整する。|長時間の画面作業で硬くなりやすい。あご引きでゆるめる。|chintuck|cervical|occipital
+splenius|splenius capitis,splenius cervicis|板状筋(頭・頸)|ばんじょうきん|neck|首の筋|頸椎・胸椎の棘突起|乳様突起、後頭骨、上位頸椎|頸神経の後枝|頭を反らし、同じ側へ回す|上を向く、振り返る。|後ろに向かって手の抵抗に耐える運動で発達する。|neckiso|cervical thoracic|occipital temporal cervical
+trapup|descending part of trapezius|僧帽筋 上部|そうぼうきん じょうぶ|shoulder|僧帽筋|後頭骨、項靱帯|鎖骨の外側1/3|副神経、頸神経|肩甲骨を引き上げ、上に回す|荷物を持つ、腕を上げる。肩こりを感じやすい場所。|肩をすくめる運動、頭上に押す運動で発達する。|shrug / press dl|occipital cervical|clavicle
+trapmid|transverse part of trapezius|僧帽筋 中部|そうぼうきん ちゅうぶ|back|僧帽筋|第7頸椎〜第3胸椎の棘突起|肩峰、肩甲棘|副神経、頸神経|肩甲骨を背骨へ寄せる|胸を張った姿勢を保つ。|肩甲骨を寄せる引く運動で発達する。|row facepull / rearraise|cervical thoracic|scapula
+traplow|ascending part of trapezius|僧帽筋 下部|そうぼうきん かぶ|back|僧帽筋|第4〜12胸椎の棘突起|肩甲棘の内側端|副神経、頸神経|肩甲骨を引き下げ、上に回す|腕を上げるとき肩甲骨を安定させる。|腕を斜め上に上げる運動や、フェイスプルで働く。|facepull / pullup row|thoracic|scapula
+lats|latissimus dorsi|広背筋|こうはいきん|back|背中の筋|第7胸椎〜仙骨、腸骨稜、下位肋骨|上腕骨の結節間溝|胸背神経|腕を後ろ・内側へ引き、内旋する|物を引き寄せる、泳ぐ、よじ登る。人体で最も面積の広い筋の一つで、逆三角形の背中を作る。|肘を腰へ引き寄せる運動で発達する。縦に引く(懸垂)と横に引く(ロー)を組み合わせる。|pullup row / dl|thoracic lumbar sacrum hip ribs|humerus
+rhomboid|rhomboid major,rhomboid minor|菱形筋(大・小)|りょうけいきん|back|肩甲骨の筋|第7頸椎〜第5胸椎の棘突起|肩甲骨の内側縁|肩甲背神経|肩甲骨を背骨へ寄せ、下に回す|猫背を防ぎ、姿勢を保つ。|肩甲骨を寄せて止めるローイングで発達する。|row / facepull rearraise|cervical thoracic|scapula
+serrpostsup|serratus posterior superior|上後鋸筋|じょうこうきょきん|back|呼吸補助筋|第7頸椎〜第3胸椎の棘突起|第2〜5肋骨|肋間神経|肋骨を引き上げる|息を吸うのを助けるとされる。|深い呼吸で使われる。|breath|cervical thoracic|ribs
+serrpostinf|serratus posterior inferior|下後鋸筋|かこうきょきん|back|呼吸補助筋|第11胸椎〜第2腰椎の棘突起|第9〜12肋骨|肋間神経、肋下神経|下位の肋骨を引き下げる|息を吐くのを助けるとされる。|しっかり吐き切る呼吸で使われる。|breath|thoracic lumbar|ribs
+iliocost|iliocostalis cervicis,iliocostalis lumborum,iliocostalis thoracis|腸肋筋|ちょうろくきん|back|脊柱起立筋|仙骨、腸骨稜、肋骨|肋骨、頸椎の横突起|脊髄神経の後枝|背骨を反らし、横に曲げる|立った姿勢を後ろから支える。起立筋の一番外側。|背中をまっすぐ保って持ち上げる運動で発達する。|backext dl / rdl birddog|sacrum hip ribs|ribs cervical
+longiss|longissimus capitis,longissimus cervicis,longissimus thoracis|最長筋|さいちょうきん|back|脊柱起立筋|仙骨、腰椎、胸椎の横突起|胸椎・頸椎の横突起、肋骨、乳様突起|脊髄神経の後枝|背骨を反らす|前かがみから体を起こす。起立筋の主役で、腰の両脇の盛り上がりを作る。|デッドリフトや背中を反らす運動で発達する。|backext dl / rdl squat birddog|sacrum lumbar thoracic|ribs thoracic cervical temporal
+spinalis|spinalis thoracis|棘筋|きょくきん|back|脊柱起立筋|下位胸椎・上位腰椎の棘突起|上位胸椎の棘突起|脊髄神経の後枝|背骨を反らす|背骨のすぐ横で姿勢を保つ。|背中を反らして止める運動で働く。|backext / birddog|thoracic lumbar|thoracic
+semispin|semispinalis capitis,semispinalis cervicis,semispinalis thoracis|半棘筋|はんきょくきん|back|背中の深層筋|頸椎・胸椎の横突起|後頭骨、頸椎・胸椎の棘突起|脊髄神経の後枝|頭と首を反らし、支える|重い頭を後ろから支える。うなじの厚みを作る。|頭を後ろに押す抵抗運動で発達する。|neckiso / backext|cervical thoracic|occipital cervical thoracic
+multifidus|multifidus cervicis,multifidus lumborum,multifidus thoracis|多裂筋|たれつきん|back|背中の深層筋|仙骨、腰椎〜頸椎の横突起側|2〜4個上の椎骨の棘突起|脊髄神経の後枝|椎骨を一つずつ安定させる|腰を守る体幹のインナーマッスル。腰痛で痩せやすい。|四つんばいで手足を伸ばす運動で、姿勢を保って働かせる。|birddog / backext plank|sacrum lumbar thoracic|lumbar thoracic cervical
+rotatores|rotatores|回旋筋|かいせんきん|back|背中の深層筋|椎骨の横突起|1〜2個上の椎骨の棘突起|脊髄神経の後枝|椎骨を安定させ、わずかに回す|背骨の位置を感じ取るセンサーの役割が大きい。|バランスを保つ体幹運動で働く。|birddog / twist|thoracic|thoracic
+tlf|posterior layer of thoracolumbar fascia|胸腰筋膜(後葉)|きょうようきんまく|back|筋膜|胸椎・腰椎・仙骨の棘突起|広背筋、殿筋、腹筋群へ連続|—(筋肉ではなく結合組織)|背中・お尻・腹部の力をつなぐ|歩くとき、広背筋と反対側のお尻の力を伝える「天然のコルセット」。|筋肉のように肥大はしない。周囲の筋を使い、よく動かすことで丈夫さを保つ。|birddog / dl|thoracic lumbar sacrum|hip
+ql|quadratus lumborum|腰方形筋|ようほうけいきん|back|腰の深層筋|腸骨稜|第12肋骨、腰椎の横突起|肋下神経、腰神経|体を横に曲げ、骨盤を引き上げる|片脚立ちや歩行で骨盤と腰を安定させる。|体を横向きに支える運動で発達する。|sideplank / dl|hip|ribs lumbar
+pecup|clavicular part of pectoralis major|大胸筋 上部|だいきょうきん じょうぶ|chest|大胸筋|鎖骨の内側半分|上腕骨の大結節稜|内側・外側胸筋神経|腕を前に上げ、内側へ寄せる|物を斜め上へ押し上げる。胸の上部の厚みを作る。|頭側を起こしたベンチで斜め上に押す。|incline / pushup press|clavicle|humerus
+pecmid|sternocostal part of pectoralis major|大胸筋 中部|だいきょうきん ちゅうぶ|chest|大胸筋|胸骨、第2〜6肋軟骨|上腕骨の大結節稜|内側・外側胸筋神経|腕を内側へ寄せ、内旋する|押す、抱きしめる、投げる。胸板の主役。|水平に押す運動と、腕を閉じる運動で発達する。|bench pushup fly / dip|manubrium sternum costalcart|humerus
+peclow|abdominal part of pectoralis major|大胸筋 下部|だいきょうきん かぶ|chest|大胸筋|腹直筋鞘|上腕骨の大結節稜|内側・外側胸筋神経|腕を引き下げ、内側へ寄せる|体を腕で支えて押し上げる。|体を前に傾けたディップスで発達する。|dip / bench pushup||humerus
+pecmin|pectoralis minor|小胸筋|しょうきょうきん|chest|肩甲骨の筋|第3〜5肋骨|肩甲骨の烏口突起|内側胸筋神経|肩甲骨を前下方へ引く|硬くなると巻き肩の原因になる。|鍛えるより、胸を開くストレッチで伸ばすことが多い。|dip / plus|ribs|scapula
+subclav|subclavius|鎖骨下筋|さこつかきん|chest|肩甲骨の筋|第1肋骨|鎖骨の下面|鎖骨下筋神経|鎖骨を引き下げて安定させる|鎖骨の関節を守る。|腕や肩を使う運動で自然に働く。|dip|ribs|clavicle
+serrant|serratus anterior|前鋸筋|ぜんきょきん|chest|肩甲骨の筋|第1〜8(9)肋骨の側面|肩甲骨の内側縁(前面)|長胸神経|肩甲骨を前へ押し出し、上に回す|パンチを打つ、腕を頭上へ上げる。脇腹のギザギザに見える筋。|腕立ての最後にさらに床を押す動きで発達する。|plus / pushup press|ribs|scapula
+extic|external intercostal muscle|外肋間筋|がいろっかんきん|chest|呼吸筋|上の肋骨の下縁|下の肋骨の上縁|肋間神経|肋骨を引き上げ、胸を広げる|息を吸う。スペアリブの肉にあたる部分。|深呼吸や、息が上がる有酸素運動で使われる。|breath|ribs|ribs
+intic|internal intercostal muscle|内肋間筋|ないろっかんきん|chest|呼吸筋|下の肋骨の上縁|上の肋骨の下縁|肋間神経|肋骨を引き下げる|強く息を吐く、咳をする。|強く吐き切る呼吸で使われる。|breath|ribs|ribs
+diaphragm|diaphragm|横隔膜|おうかくまく|abdomen|呼吸筋|剣状突起、下位肋骨、腰椎|腱中心|横隔神経|収縮して下がり、胸の空間を広げる|安静時の呼吸の主役。収縮のけいれんがしゃっくり。|お腹をふくらませる腹式呼吸や持久運動で鍛えられる。|breath / drawin|ribs lumbar sternum|
+rectus|rectus abdominis|腹直筋|ふくちょくきん|abdomen|腹筋群|恥骨|剣状突起、第5〜7肋軟骨|肋間神経|体を丸める、骨盤を後ろに傾ける|起き上がる、お腹に力を入れる。「シックスパック」の筋。|体を丸める運動で上から、脚を引き寄せる運動で下から刺激する。割れて見えるには体脂肪を減らすことも必要。|crunch legraise / plank|hip|sternum costalcart
+extob|external oblique|外腹斜筋|がいふくしゃきん|abdomen|腹筋群|第5〜12肋骨の外面|腸骨稜、白線|肋間神経|体を反対側へひねり、同じ側へ曲げる|投げる、振り向く。くびれを作る脇腹の表層。|ひねる運動と、横向きで支える運動で発達する。|twist sideplank / crunch plank|ribs|hip
+intob|internal oblique|内腹斜筋|ないふくしゃきん|abdomen|腹筋群|胸腰筋膜、腸骨稜|第10〜12肋骨、白線|肋間神経、腸骨下腹神経ほか|体を同じ側へひねり、曲げる|外腹斜筋と対になって体を回し、腰を安定させる。|ひねる運動と横向きで支える運動で発達する。|twist sideplank / drawin|hip|ribs
+transab|transversus abdominis|腹横筋|ふくおうきん|abdomen|腹筋群(深層)|第7〜12肋軟骨、胸腰筋膜、腸骨稜|白線、恥骨|肋間神経、腸骨下腹神経ほか|お腹を締めて腹圧を高める|手足を動かす直前に働き、腰を守る「天然のコルセット」。|お腹をへこませたまま呼吸する運動で働かせる。|drawin plank / birddog|costalcart hip|hip
+lineaalba|linea alba|白線|はくせん|abdomen|腱膜|剣状突起|恥骨結合|—(筋肉ではなく結合組織)|左右の腹筋をつなぐ|お腹の中央の縦の線。妊娠時には伸びて広がる。|筋肉ではないため鍛えられない。周囲の腹筋群を整えて支える。|drawin|sternum|hip
+pelvicfloor|pubococcygeus,iliococcygeus,puborectalis,coccygeus|骨盤底筋(肛門挙筋・尾骨筋)|こつばんていきん こうもんきょきん|hip|骨盤底筋|恥骨、坐骨棘|尾骨、仙骨、肛門尾骨靱帯|仙骨神経、陰部神経|骨盤の底を閉じ、内臓を支える|尿や便の漏れを防ぐ。出産や加齢でゆるみやすい。|肛門と尿道を締めて、ゆるめる運動で発達する。|kegel / drawin|hip|sacrum
+deltfront|clavicular part of deltoid|三角筋 前部|さんかくきん ぜんぶ|shoulder|三角筋|鎖骨の外側1/3|上腕骨の三角筋粗面|腋窩神経|腕を前に上げ、内旋する|物を持ち上げる、押す。|頭上や前へ押す運動で発達する。|press incline / bench pushup|clavicle|humerus
+deltmid|acromial part of deltoid|三角筋 中部|さんかくきん ちゅうぶ|shoulder|三角筋|肩甲骨の肩峰|上腕骨の三角筋粗面|腋窩神経|腕を真横に上げる|つり革をつかむ。肩幅の広さを作る。|腕を横に上げる運動で発達する。|sideraise / press|scapula|humerus
+deltrear|spinal part of deltoid|三角筋 後部|さんかくきん こうぶ|shoulder|三角筋|肩甲棘|上腕骨の三角筋粗面|腋窩神経|腕を後ろへ引き、外旋する|ドアを引く。巻き肩を防ぐ。|前かがみで腕を開く運動で発達する。|rearraise facepull / row|scapula|humerus
+supraspin|supraspinatus|棘上筋|きょくじょうきん|shoulder|ローテーターカフ|肩甲骨の棘上窩|上腕骨の大結節|肩甲上神経|腕を横に上げ始める、骨頭を安定させる|肩のインナーマッスル。腱板断裂が最も起こりやすい。|軽い重さで腕を30度ほど横に上げる。重すぎると三角筋に逃げる。|sideraise extrot|scapula|humerus
+infraspin|infraspinatus muscle|棘下筋|きょくかきん|shoulder|ローテーターカフ|肩甲骨の棘下窩|上腕骨の大結節|肩甲上神経|腕を外旋する|投げた腕にブレーキをかける。|チューブで手を外に開く運動で発達する。|extrot facepull / rearraise|scapula|humerus
+teresmin|teres minor|小円筋|しょうえんきん|shoulder|ローテーターカフ|肩甲骨の外側縁|上腕骨の大結節|腋窩神経|腕を外旋する|棘下筋を助け、肩の後ろを安定させる。|チューブ外旋を軽い負荷で多めに行う。|extrot / facepull|scapula|humerus
+subscap|subscapularis|肩甲下筋|けんこうかきん|shoulder|ローテーターカフ|肩甲骨の前面(肩甲下窩)|上腕骨の小結節|肩甲下神経|腕を内旋する|背中に手を回す。カフの中で最も大きい。|チューブで手をお腹側へ引く運動で発達する。|introt|scapula|humerus
+teresmaj|teres major|大円筋|だいえんきん|shoulder|肩の筋|肩甲骨の下角|上腕骨の小結節稜|肩甲下神経|腕を後ろ・内側へ引く|広背筋を助ける。脇の後ろの厚みを作る。|懸垂やローイングで広背筋と一緒に発達する。|pullup row|scapula|humerus
+coracobr|coracobrachialis|烏口腕筋|うこうわんきん|arm|上腕の筋|肩甲骨の烏口突起|上腕骨の内側中央|筋皮神経|腕を前に上げ、内側へ寄せる|腕を体に引きつける。|腕を閉じる運動や、頭上に押す運動で働く。|fly / press|scapula|humerus
+bicepslong|long head of biceps brachii|上腕二頭筋 長頭|じょうわんにとうきん ちょうとう|arm|上腕二頭筋|肩甲骨の関節上結節|橈骨粗面、前腕の筋膜|筋皮神経|肘を曲げ、手のひらを上に返す|物を持ち上げる。力こぶの外側の高さを作る。|肘を体より後ろに引いた姿勢でのカールでよく伸びて発達する。|curl / hammer pullup|scapula|radius
+bicepsshort|short head of biceps brachii|上腕二頭筋 短頭|じょうわんにとうきん たんとう|arm|上腕二頭筋|肩甲骨の烏口突起|橈骨粗面、前腕の筋膜|筋皮神経|肘を曲げ、手のひらを上に返す|力こぶの内側の厚みを作る。|手のひらを上に向けたカールで発達する。|curl / pullup row|scapula|radius
+brachialis|brachialis|上腕筋|じょうわんきん|arm|上腕の筋|上腕骨の前面下半分|尺骨粗面|筋皮神経|肘を曲げる|肘を曲げる力の主役。二頭筋の下にある。|親指を上に向けたカールで発達し、腕を太く見せる。|hammer curl / pullup|humerus|ulna
+triclong|long head of triceps brachii|上腕三頭筋 長頭|じょうわんさんとうきん ちょうとう|arm|上腕三頭筋|肩甲骨の関節下結節|尺骨の肘頭|橈骨神経|肘を伸ばし、腕を後ろへ引く|二の腕の裏の大部分を占める。|腕を頭上に上げたフレンチプレスでよく伸びて発達する。|pressdown / dip pushup|scapula|ulna
+triclat|lateral head of triceps brachii|上腕三頭筋 外側頭|じょうわんさんとうきん がいそくとう|arm|上腕三頭筋|上腕骨の後面上部|尺骨の肘頭|橈骨神経|肘を伸ばす|押す動作の力強さを担う。腕の外側の輪郭を作る。|プレスダウンや、手幅の狭い腕立て伏せで発達する。|pressdown dip / pushup bench|humerus|ulna
+tricmed|medial head of triceps brachii|上腕三頭筋 内側頭|じょうわんさんとうきん ないそくとう|arm|上腕三頭筋|上腕骨の後面下部|尺骨の肘頭|橈骨神経|肘を伸ばす|軽い力でも常に働く、肘伸ばしの基礎。|肘を最後まで伸ばし切る運動で発達する。|pressdown / pushup press|humerus|ulna
+anconeus|anconeus|肘筋|ちゅうきん|forearm|前腕の筋|上腕骨の外側上顆|尺骨の肘頭|橈骨神経|肘を伸ばすのを助ける|肘の関節を安定させる。|肘を伸ばす運動で一緒に働く。|pressdown|humerus|ulna
+brachiorad|brachioradialis|腕橈骨筋|わんとうこつきん|forearm|前腕の筋|上腕骨の外側下部|橈骨の茎状突起|橈骨神経|肘を曲げる(親指が上の向きで最も強い)|ジョッキを持ち上げる。前腕の親指側のふくらみ。|親指を上に向けたカールで発達する。|hammer / revwrist pullup|humerus|radius
+pronteres|humeral head of pronator teres,ulnar head of pronator teres|円回内筋|えんかいないきん|forearm|前腕前面の筋|上腕骨の内側上顆、尺骨|橈骨の外側中央|正中神経|手のひらを下に返す|ドライバーを回す、キーボードを打つ姿勢を作る。|ハンマーをゆっくり返す運動で発達する。|pronsup / wristcurl|humerus ulna|radius
+fcr|flexor carpi radialis|橈側手根屈筋|とうそくしゅこんくっきん|forearm|前腕前面の筋|上腕骨の内側上顆|第2・3中手骨の底|正中神経|手首を曲げ、親指側へ傾ける|投げる、ラケットを振る。|手のひらを上にしたリストカールで発達する。|wristcurl / grip|humerus|metacarpal
+palmlong|palmaris longus|長掌筋|ちょうしょうきん|forearm|前腕前面の筋|上腕骨の内側上顆|手掌腱膜|正中神経|手首を曲げ、手のひらを張る|1割前後の人には生まれつき無いが、機能に支障はない。腱移植に使われる。|リストカールやグリップで働く。|wristcurl / grip|humerus|
+fcu|humeral head of flexor carpi ulnaris,ulnar head of flexor carpi ulnaris|尺側手根屈筋|しゃくそくしゅこんくっきん|forearm|前腕前面の筋|上腕骨の内側上顆、尺骨|豆状骨、第5中手骨|尺骨神経|手首を曲げ、小指側へ傾ける|金づちを振り下ろす。|リストカールで発達する。|wristcurl / grip|humerus ulna|carpal metacarpal
+fds|flexor digitorum superficialis|浅指屈筋|せんしくっきん|forearm|前腕前面の筋|上腕骨の内側上顆、尺骨、橈骨|人差し指〜小指の中節骨|正中神経|指の第2関節を曲げる|物を握る、荷物を提げる。|握る運動や、ぶら下がりで発達する。|grip / wristcurl dl|humerus ulna radius|phalhand
+fdp|flexor digitorum profundus|深指屈筋|しんしくっきん|forearm|前腕前面の深層筋|尺骨の前面、骨間膜|人差し指〜小指の末節骨|正中神経、尺骨神経|指の第1関節を曲げる|指先に力を入れる、つかまる。|指先まで巻き込んで握る運動で発達する。|grip / dl|ulna|phalhand
+fpl|flexor pollicis longus|長母指屈筋|ちょうぼしくっきん|forearm|前腕前面の深層筋|橈骨の前面、骨間膜|親指の末節骨|正中神経|親指の先を曲げる|つまむ、スマホで文字を打つ。|親指で強くつまむ運動で発達する。|grip|radius|phalhand
+pronquad|pronator quadratus|方形回内筋|ほうけいかいないきん|forearm|前腕前面の深層筋|尺骨の下部前面|橈骨の下部前面|正中神経|手のひらを下に返す|手首の近くで橈骨と尺骨をつなぎとめる。|ハンマー回旋で円回内筋と一緒に働く。|pronsup|ulna|radius
+flexret|flexor retinaculum of wrist|屈筋支帯|くっきんしたい|hand|靱帯|舟状骨、大菱形骨|豆状骨、有鈎骨|—(筋肉ではなく結合組織)|手首の腱を押さえ、手根管の屋根を作る|この下で正中神経が圧迫されると、手根管症候群になる。|鍛えられない。手首を反らし続ける姿勢を避けて負担を減らす。||carpal|carpal
+ecrl|extensor carpi radialis longus|長橈側手根伸筋|ちょうとうそくしゅこんしんきん|forearm|前腕後面の筋|上腕骨の外側下部|第2中手骨の底|橈骨神経|手首を反らし、親指側へ傾ける|強く握るとき手首を安定させる。|手の甲を上にしたリストカールで発達する。|revwrist / grip hammer|humerus|metacarpal
+ecrb|extensor carpi radialis brevis|短橈側手根伸筋|たんとうそくしゅこんしんきん|forearm|前腕後面の筋|上腕骨の外側上顆|第3中手骨の底|橈骨神経|手首を反らす|テニス肘で痛みが出やすい筋。|ゆっくり下ろすリバースリストカールが、強化と予防に使われる。|revwrist / grip|humerus|metacarpal
+extdig|extensor digitorum|指伸筋|ししんきん|forearm|前腕後面の筋|上腕骨の外側上顆|人差し指〜小指の中節骨・末節骨|橈骨神経|指を伸ばす|手を開く、キーボードから指を離す。手の甲に浮き出る腱。|輪ゴムで指を開く運動で発達する。|fingeropen revwrist|humerus|phalhand
+edm|extensor digiti minimi|小指伸筋|しょうししんきん|forearm|前腕後面の筋|上腕骨の外側上顆|小指の指背腱膜|橈骨神経|小指を伸ばす|小指だけを立てられるのはこの筋のおかげ。|指開きで働く。|fingeropen|humerus|phalhand
+ecu|extensor carpi ulnaris|尺側手根伸筋|しゃくそくしゅこんしんきん|forearm|前腕後面の筋|上腕骨の外側上顆、尺骨|第5中手骨の底|橈骨神経|手首を反らし、小指側へ傾ける|手首の小指側を安定させる。|リバースリストカールで発達する。|revwrist|humerus ulna|metacarpal
+supinator|supinator|回外筋|かいがいきん|forearm|前腕後面の深層筋|上腕骨の外側上顆、尺骨|橈骨の上部|橈骨神経|手のひらを上に返す|ドアノブやねじを回す。|ハンマーをゆっくり返す運動で発達する。|pronsup / curl|humerus ulna|radius
+apl|abductor pollicis longus|長母指外転筋|ちょうぼしがいてんきん|forearm|前腕後面の深層筋|橈骨・尺骨の後面|第1中手骨の底|橈骨神経|親指を外へ開く|手首の親指側で腱が炎症を起こすとドケルバン病になる。|親指に輪ゴムをかけて開く。使いすぎに注意。|fingeropen|radius ulna|metacarpal
+epb|extensor pollicis brevis|短母指伸筋|たんぼししんきん|forearm|前腕後面の深層筋|橈骨の後面|親指の基節骨|橈骨神経|親指の付け根を伸ばす|「いいね」の形を作る。|親指を伸ばす軽い抵抗運動で働く。|fingeropen|radius|phalhand
+epl|extensor pollicis longus|長母指伸筋|ちょうぼししんきん|forearm|前腕後面の深層筋|尺骨の後面|親指の末節骨|橈骨神経|親指の先を伸ばす|親指を立てると、手首に腱が浮き出る。|指開きで働く。|fingeropen|ulna|phalhand
+extind|extensor indicis|示指伸筋|じししんきん|forearm|前腕後面の深層筋|尺骨の後面|人差し指の指背腱膜|橈骨神経|人差し指を伸ばす|指をさす。|人差し指だけを上げる運動で働く。|fingeropen|ulna|phalhand
+thenar|abductor pollicis brevis,opponens pollicis,right flexor pollicis brevis,flexor pollicis brevis|母指球筋|ぼしきゅうきん|hand|手の筋|屈筋支帯、舟状骨、大菱形骨|親指の基節骨、第1中手骨|正中神経(一部尺骨神経)|親指を曲げ、開き、他の指と向かい合わせる|つまむ・つかむという人間らしい手の動きの要。|親指と各指で強くつまむ運動で発達する。|grip / fingeropen|carpal|metacarpal phalhand
+addpoll|oblique head of adductor pollicis,transverse head of adductor pollicis|母指内転筋|ぼしないてんきん|hand|手の筋|有頭骨、第2・3中手骨|親指の基節骨|尺骨神経|親指を手のひらへ寄せる|紙を挟む、鍵をつまむ。|板をつまんで持つ運動で発達する。|grip|carpal metacarpal|phalhand
+hypothenar|abductor digiti minimi of hand,flexor digiti minimi brevis of hand,opponens digiti minimi of hand|小指球筋|しょうしきゅうきん|hand|手の筋|豆状骨、有鈎骨、屈筋支帯|小指の基節骨、第5中手骨|尺骨神経|小指を開き、曲げ、手のひらをくぼませる|棒を小指側でしっかり握る。|握る運動と、小指を開く運動で発達する。|grip fingeropen|carpal|metacarpal phalhand
+interhand|set of palmar interossei of hand,set of dorsal interossei of hand|骨間筋(手)|こっかんきん て|hand|手の筋|中手骨|指の基節骨、指背腱膜|尺骨神経|指を開く・閉じる|楽器演奏やタイピングなどの細かな動き。|輪ゴムで指を開き、紙を指で挟む。|fingeropen grip|metacarpal|phalhand
+lumbhand|set of lumbricals of hand|虫様筋(手)|ちゅうようきん て|hand|手の筋|深指屈筋の腱|指背腱膜|正中神経、尺骨神経|指の付け根を曲げ、指先を伸ばす|箸やペンを持つ形を作る。|指を伸ばしたまま付け根だけを曲げる運動で働く。|grip fingeropen||phalhand
+psoas|psoas major|大腰筋|だいようきん|hip|腸腰筋|第12胸椎〜第5腰椎|大腿骨の小転子|腰神経叢|股関節を曲げる|脚を上げて歩く、階段を上る。上半身と下半身を直接つなぐ筋。|膝を胸へ高く引き上げる運動で発達する。座りすぎで硬くなりやすい。|legraise / lunge|thoracic lumbar|femur
+iliacus|iliacus|腸骨筋|ちょうこつきん|hip|腸腰筋|腸骨の内面(腸骨窩)|大腿骨の小転子|大腿神経|股関節を曲げる|大腰筋と合わせて腸腰筋と呼ばれ、歩幅と姿勢を支える。|ニーレイズで発達する。後ろ脚を伸ばすストレッチも効果的。|legraise / lunge|hip|femur
+glutmax|gluteus maximus|大殿筋|だいでんきん|hip|殿筋群|腸骨の後面、仙骨、尾骨|腸脛靱帯、大腿骨の殿筋粗面|下殿神経|股関節を伸ばし、外に回す|立ち上がる、階段を上る、走る。人体で最も大きな筋の一つ。|股関節を深く曲げてから伸ばす運動で発達する。上でお尻を締めて止める。|hipthrust squat bulg / rdl dl lunge|hip sacrum|femur
+glutmed|gluteus medius|中殿筋|ちゅうでんきん|hip|殿筋群|腸骨の外面|大腿骨の大転子|上殿神経|脚を外に開き、骨盤を水平に保つ|歩くとき骨盤が傾くのを防ぐ。弱ると体が左右に揺れる。|脚を横に開く運動と、片脚で立つ運動で発達する。|sideleg clam / bulg balance|hip|femur
+glutmin|gluteus minimus|小殿筋|しょうでんきん|hip|殿筋群|腸骨の外面(中殿筋の下)|大腿骨の大転子|上殿神経|脚を外に開き、内に回す|中殿筋を助けて骨盤を安定させる。|サイドレッグレイズや片脚立ちで発達する。|sideleg / balance|hip|femur
+tfl|tensor fasciae latae|大腿筋膜張筋|だいたいきんまくちょうきん|hip|殿筋群|上前腸骨棘|腸脛靱帯(脛骨)|上殿神経|股関節を曲げ、外に開き、内に回す|歩くとき膝と骨盤を横から安定させる。|脚を横に上げる運動で働く。張りやすいのでストレッチも行う。|sideleg / balance|hip|tibia
+itb|iliotibial tract|腸脛靱帯|ちょうけいじんたい|thigh|靱帯・腱膜|腸骨稜、大殿筋、大腿筋膜張筋|脛骨の外側(ガーディ結節)|—(筋肉ではなく結合組織)|膝の外側を支える|ランナーの膝の外側の痛み(ランナー膝)に関わる。|鍛えて伸び縮みするものではない。中殿筋を強くすると負担が減る。|sideleg clam|hip|tibia
+piriformis|piriformis|梨状筋|りじょうきん|hip|深層外旋六筋|仙骨の前面|大腿骨の大転子|仙骨神経叢|股関節を外に回す|すぐ下を坐骨神経が通り、硬くなるとしびれの一因になることがある。|クラムシェルで働く。ストレッチも併せて行う。|clam|sacrum|femur
+gemobt|gemellus inferior,gemellus superior,obturator internus|内閉鎖筋・双子筋|ないへいさきん そうしきん|hip|深層外旋六筋|閉鎖孔の内面、坐骨|大腿骨の大転子の内側|仙骨神経叢|股関節を外に回し、骨頭を安定させる|股関節の「ローテーターカフ」として働く。|膝を外へ開く運動で働く。|clam|hip|femur
+obtext|obturator externus|外閉鎖筋|がいへいさきん|hip|深層外旋六筋|閉鎖孔の外面|大腿骨の転子窩|閉鎖神経|股関節を外に回す|股関節の前下方を支える。|クラムシェルや内もも運動で働く。|clam / adduct|hip|femur
+quadfem|quadratus femoris|大腿方形筋|だいたいほうけいきん|hip|深層外旋六筋|坐骨結節|大腿骨の転子間稜|仙骨神経叢|股関節を外に回す|股関節の後ろを安定させる。|クラムシェルで働く。|clam|hip|femur
+sartorius|sartorius|縫工筋|ほうこうきん|thigh|太もも前の筋|上前腸骨棘|脛骨の内側上部(鵞足)|大腿神経|股関節を曲げて外に開き、膝を曲げる|あぐらをかく動き。人体で最も長い筋。|膝を外へ開きながら引き上げる運動で発達する。|legraise / lunge clam|hip|tibia
+rectfem|rectus femoris|大腿直筋|だいたいちょくきん|thigh|大腿四頭筋|下前腸骨棘、寛骨臼の上縁|膝蓋骨、脛骨粗面|大腿神経|膝を伸ばし、股関節を曲げる|蹴る、走る。四頭筋で唯一、股関節もまたぐ。|膝を伸ばす運動で発達する。スクワットだけでは刺激が入りにくい。|legext / lunge legraise|hip|patella tibia
+vastlat|vastus lateralis|外側広筋|がいそくこうきん|thigh|大腿四頭筋|大腿骨の大転子、粗線の外側|膝蓋骨、脛骨粗面|大腿神経|膝を伸ばす|立つ、座る、階段を上る。四頭筋で最も大きい。|深くしゃがむ運動と、膝を伸ばす運動で発達する。|squat legext / bulg lunge|femur|patella tibia
+vastmed|vastus medialis|内側広筋|ないそくこうきん|thigh|大腿四頭筋|大腿骨の粗線の内側|膝蓋骨、脛骨粗面|大腿神経|膝を伸ばし、膝の皿を内側に引く|膝の皿を安定させる。膝の内側の上にある、しずく形のふくらみ。|膝を最後まで伸ばし切る運動、深いスクワットで発達する。|squat legext / bulg lunge|femur|patella tibia
+vastint|vastus intermedius|中間広筋|ちゅうかんこうきん|thigh|大腿四頭筋|大腿骨の前面|膝蓋骨、脛骨粗面|大腿神経|膝を伸ばす|大腿直筋の下に隠れ、膝を伸ばす力を支える。|スクワットや膝を伸ばす運動で発達する。|squat legext / lunge|femur|patella tibia
+pectineus|pectineus|恥骨筋|ちこつきん|thigh|内転筋群|恥骨の上部|大腿骨の上部内側|大腿神経(閉鎖神経)|股関節を曲げ、内側へ寄せる|脚を組む動き。|内ももで挟む運動と、膝を上げる運動で働く。|adduct / legraise|hip|femur
+addlong|adductor longus|長内転筋|ちょうないてんきん|thigh|内転筋群|恥骨|大腿骨の粗線(中央)|閉鎖神経|脚を内側へ寄せる|サッカーのキックで傷めやすい。|内ももで挟む運動、足幅の広いスクワットで発達する。|adduct / squat|hip|femur
+addbrev|adductor brevis|短内転筋|たんないてんきん|thigh|内転筋群|恥骨下枝|大腿骨の粗線(上部)|閉鎖神経|脚を内側へ寄せる|歩くとき脚が外へ流れるのを防ぐ。|内ももで挟む運動で発達する。|adduct / lunge|hip|femur
+addmag|adductor magnus,adductor minimus|大内転筋|だいないてんきん|thigh|内転筋群|恥骨下枝、坐骨結節|大腿骨の粗線、内転筋結節|閉鎖神経、坐骨神経|脚を内側へ寄せ、股関節を伸ばす|内ももで最大の筋。しゃがんで立つ力を助ける。|深いスクワットと、内ももで挟む運動で発達する。|adduct squat / rdl bulg|hip|femur
+gracilis|gracilis|薄筋|はっきん|thigh|内転筋群|恥骨下枝|脛骨の内側上部(鵞足)|閉鎖神経|脚を内側へ寄せ、膝を曲げる|膝の内側を安定させる。|内ももで挟む運動で発達する。|adduct / legcurl|hip|tibia
+bflong|long head of biceps femoris|大腿二頭筋 長頭|だいたいにとうきん ちょうとう|thigh|ハムストリングス|坐骨結節|腓骨頭|脛骨神経(坐骨神経)|股関節を伸ばし、膝を曲げる|走る推進力を生む。短距離走で最も肉離れしやすい。|股関節を伸ばす運動と、膝を曲げる運動の両方を行う。|rdl legcurl nordic / hipthrust dl|hip|fibula
+bfshort|short head of biceps femoris|大腿二頭筋 短頭|だいたいにとうきん たんとう|thigh|ハムストリングス|大腿骨の粗線|腓骨頭|総腓骨神経(坐骨神経)|膝を曲げ、外に回す|膝だけに作用する。|膝を曲げる運動で発達する。|legcurl nordic|femur|fibula
+semiten|semitendinosus|半腱様筋|はんけんようきん|thigh|ハムストリングス|坐骨結節|脛骨の内側上部(鵞足)|脛骨神経(坐骨神経)|股関節を伸ばし、膝を曲げる|前十字靱帯の再建で、腱がよく使われる。|膝を曲げる運動、特にノルディックハムで発達する。|legcurl nordic / rdl|hip|tibia
+semimem|semimembranosus|半膜様筋|はんまくようきん|thigh|ハムストリングス|坐骨結節|脛骨の内側顆|脛骨神経(坐骨神経)|股関節を伸ばし、膝を曲げる|前かがみの体を後ろから支える。|太もも裏を伸ばしながら行うルーマニアンデッドリフトで発達する。|rdl legcurl / hipthrust|hip|tibia
+popliteus|popliteus|膝窩筋|しっかきん|leg|膝裏の筋|大腿骨の外側顆|脛骨の後面上部|脛骨神経|伸び切った膝の「鍵」を外して曲げ始める|歩くとき膝の回旋を調整する。|膝を曲げる運動や片脚立ちで働く。|legcurl balance|femur|tibia
+gastromed|medial head of gastrocnemius|腓腹筋 内側頭|ひふくきん ないそくとう|leg|下腿三頭筋|大腿骨の内側顆|踵骨(アキレス腱)|脛骨神経|つま先立ちをする、膝を曲げる|走る、跳ぶ。ふくらはぎの内側のふくらみ。|膝を伸ばしたカーフレイズで発達する。|calf / legcurl|femur|calcaneus
+gastrolat|lateral head of gastrocnemius|腓腹筋 外側頭|ひふくきん がいそくとう|leg|下腿三頭筋|大腿骨の外側顆|踵骨(アキレス腱)|脛骨神経|つま先立ちをする、膝を曲げる|ジャンプの瞬発力を担う。|膝を伸ばしたカーフレイズで発達する。|calf / legcurl|femur|calcaneus
+soleus|soleus|ヒラメ筋|ひらめきん|leg|下腿三頭筋|脛骨・腓骨の後面上部|踵骨(アキレス腱)|脛骨神経|つま先立ちをする|立ち続けるための持久力の筋。血液を心臓へ押し戻す「第二の心臓」。|膝を曲げた姿勢でのカーフレイズで発達する。|seatcalf / calf|tibia fibula|calcaneus
+achilles|calcaneal tendon|アキレス腱|あきれすけん|leg|腱|腓腹筋・ヒラメ筋|踵骨隆起|—(筋肉ではなく腱)|ふくらはぎの力をかかとへ伝える|人体で最も太く強い腱。ばねのように力を蓄える。|ゆっくり下ろすカーフレイズを続けると、丈夫さが増す。|calf seatcalf||calcaneus
+plantaris|plantaris|足底筋|そくていきん|leg|膝裏の筋|大腿骨の外側顆の上|踵骨|脛骨神経|腓腹筋をわずかに助ける|細長い腱を持つ小さな筋。約1割の人には無い。|カーフレイズで一緒に働く。|calf|femur|calcaneus
+tibant|tibialis anterior|前脛骨筋|ぜんけいこつきん|leg|すね前面の筋|脛骨の外側面|内側楔状骨、第1中足骨|深腓骨神経|つま先を上げ、足裏を内側へ向ける|歩くとき、つまずかないようにつま先を上げる。|つま先を引き上げる運動で発達する。|toeraise / balance|tibia|tarsal metatarsal
+ehl|extensor hallucis longus|長母趾伸筋|ちょうぼししんきん|leg|すね前面の筋|腓骨の前面、骨間膜|足の親指の末節骨|深腓骨神経|足の親指を反らす|歩き出しで親指を持ち上げる。|親指だけを上げる運動とトゥレイズで働く。|toeraise|fibula|phalfoot
+edl|extensor digitorum longus|長趾伸筋|ちょうししんきん|leg|すね前面の筋|脛骨の外側顆、腓骨の前面|第2〜5趾の中節骨・末節骨|深腓骨神経|足の指を反らし、つま先を上げる|足の甲に浮き出る腱。|トゥレイズで発達する。|toeraise|tibia fibula|phalfoot
+fibtert|fibularis tertius|第三腓骨筋|だいさんひこつきん|leg|すね前面の筋|腓骨の下部前面|第5中足骨の底|深腓骨神経|つま先を上げ、足裏を外へ向ける|ほぼ人間だけにある筋で、無い人もいる。|トゥレイズやチューブ外返しで働く。|toeraise band_ev|fibula|metatarsal
+fiblong|fibularis longus|長腓骨筋|ちょうひこつきん|leg|すね外側の筋|腓骨の外側面上部|第1中足骨、内側楔状骨(足裏)|浅腓骨神経|足裏を外へ向け、横アーチを支える|足首が内側にひねられるのを防ぐ。|チューブ外返しと片脚立ちで発達する。|band_ev / balance calf|fibula|metatarsal tarsal
+fibbrev|fibularis brevis|短腓骨筋|たんひこつきん|leg|すね外側の筋|腓骨の外側面下部|第5中足骨の底|浅腓骨神経|足裏を外へ向ける|ねんざから足首を守る。|チューブ外返しと片脚立ちで発達する。|band_ev / balance|fibula|metatarsal
+tibpost|tibialis posterior|後脛骨筋|こうけいこつきん|leg|すね後面の深層筋|脛骨・腓骨の後面、骨間膜|舟状骨、楔状骨、第2〜4中足骨|脛骨神経|足裏を内側へ向け、土踏まずを引き上げる|弱ると扁平足の原因になる。|内返しの運動と、つま先立ちで発達する。|band_inv calf / balance|tibia fibula|tarsal metatarsal
+fhl|flexor hallucis longus|長母趾屈筋|ちょうぼしくっきん|leg|すね後面の深層筋|腓骨の後面|足の親指の末節骨|脛骨神経|足の親指を曲げる|地面を蹴り出す最後の力。バレエで傷めやすい。|タオルを足指でたぐる運動で発達する。|towel / calf|fibula|phalfoot
+fdl|flexor digitorum longus|長趾屈筋|ちょうしくっきん|leg|すね後面の深層筋|脛骨の後面|第2〜5趾の末節骨|脛骨神経|足の指を曲げる|地面をつかむ。|タオルギャザーで発達する。|towel / calf|tibia|phalfoot
+ehb|extensor hallucis brevis|短母趾伸筋|たんぼししんきん あし|foot|足の甲の筋|踵骨の上面|足の親指の基節骨|深腓骨神経|足の親指を反らす|足の甲の外側のふくらみの一部。|足の指を反らす運動で働く。|toeraise|calcaneus|phalfoot
+abdhal|abductor hallucis|母趾外転筋|ぼしがいてんきん|foot|足裏の筋|踵骨隆起|足の親指の基節骨|内側足底神経|足の親指を開き、土踏まずを支える|外反母趾や扁平足と関わりが深い。|親指を外へ開く「足指グーパー」、タオルギャザーで発達する。|towel / balance|calcaneus|phalfoot
+fdb|flexor digitorum brevis|短趾屈筋|たんしくっきん|foot|足裏の筋|踵骨隆起|第2〜5趾の中節骨|内側足底神経|足の指を曲げる|土踏まずを保つ。|タオルギャザーで発達する。|towel / balance|calcaneus|phalfoot
+abdminfoot|abductor digiti minimi of foot,flexor digiti minimi brevis of foot,opponens digiti minimi of foot|小趾の筋|しょうしのきん しょうしがいてんきん|foot|足裏の筋|踵骨、第5中足骨|小趾の基節骨|外側足底神経|小趾を開き、曲げる|足の外側のアーチを支える。|足指グーパーで働く。|towel / balance|calcaneus metatarsal|phalfoot
+fhb|lateral head of flexor hallucis brevis,medial head of flexor hallucis brevis|短母趾屈筋|たんぼしくっきん|foot|足裏の筋|立方骨、楔状骨|足の親指の基節骨|内側足底神経|足の親指の付け根を曲げる|蹴り出しを支える。腱の中に種子骨がある。|タオルギャザー、つま先立ちで発達する。|towel / calf|tarsal|phalfoot
+addhal|oblique head of adductor hallucis,transverse head of adductor hallucis|母趾内転筋|ぼしないてんきん あし|foot|足裏の筋|第2〜4中足骨、趾の関節包|足の親指の基節骨|外側足底神経|親指を他の指へ寄せ、横アーチを支える|開張足と関わる。|タオルギャザーで働く。|towel|metatarsal|phalfoot
+lumbfoot|first lumbrical of foot,second lumbrical of foot,third lumbrical of foot,fourth lumbrical of foot|虫様筋(足)|ちゅうようきん あし|foot|足裏の筋|長趾屈筋の腱|第2〜5趾の基節骨|内側・外側足底神経|足の指の付け根を曲げる|指をまっすぐ保ち、ハンマートゥを防ぐ。|指を伸ばしたまま付け根を曲げる運動で働く。|towel||phalfoot
+interfoot|first plantar interosseous of foot,second plantar interosseous of foot,third plantar interosseous of foot|底側骨間筋(足)|ていそくこっかんきん|foot|足裏の筋|第3〜5中足骨|第3〜5趾の基節骨|外側足底神経|足の指を閉じる|足の前側を安定させる。|足指グーパーの「グー」で働く。|towel / balance|metatarsal|phalfoot

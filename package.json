@@ -1,0 +1,1 @@
+{"name":"jintai-atlas","private":true,"type":"module","scripts":{"build:models":"node tools/build.mjs && node tools/ruby.mjs && node tools/more.mjs","start":"npx serve public"},"devDependencies":{"@gltf-transform/core":"*","@gltf-transform/extensions":"*","draco3dgltf":"*","meshoptimizer":"*","three":"^0.170.0","three-mesh-bvh":"^0.10.1"}}

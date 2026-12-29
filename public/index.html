@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>人体さわる図鑑</title>
+<meta name="claude:search" content="3Dの全身モデルに触れて、筋肉・骨・内臓を調べる日本語の解剖図鑑アプリ。部位をタップすると名称、役割、起始・停止、鍛え方を表示し、指で回転・拡大できる。表層筋、深層筋、骨格、内臓の層を切り替え、種目名からも筋肉を検索できる。陸上短距離のスタートと疾走を筋肉つきで再生し、場面ごとの体の使い方を見られる。関節の動き、悩み別の案内、ストレッチ、クイズ付き。スマートフォンでは操作を画面の下側に集め、片手で使える。落ち着いた医学イラスト調で、筋肉をX線のように透かして骨を見られる見た目。3D anatomy atlas, muscle and bone explorer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="app.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head><body>
+<main id="stage" aria-label="人体の3Dモデル">
+  <canvas id="cv" tabindex="0" aria-label="人体の3Dモデル。ドラッグで回転、ピンチやホイールで拡大、タップで部位を選択。矢印キーで回転、プラスとマイナスで拡大縮小"></canvas>
+  <div id="tag" hidden></div>
+  <div id="load"><b id="loadt">人体モデルを読み込んでいます</b><i><span id="bar"></span></i></div>
+  <nav id="layers" aria-label="表示する層">
+    <button data-m="sup">筋肉<small>表層</small></button><button data-m="deep">筋肉<small>深層</small></button><button data-m="bone">骨格</button><button data-m="organ">内臓</button>
+  </nav>
+  <div id="views" aria-label="視点">
+    <button data-v="front">前</button><button data-v="back">後</button><button data-v="side">横</button><button data-v="all">全身</button>
+    <button data-v="in" aria-label="拡大">＋</button><button data-v="out" aria-label="縮小">−</button>
+  </div>
+  <div id="thumb" aria-label="片手操作">
+    <button data-turn="all" aria-label="全身を表示">全身</button><button data-turn="next" aria-label="見る向きを変える。前、横、後ろの順">向き</button>
+    <div id="zoom"><button data-v="in" aria-label="拡大。上下になぞっても拡大縮小できます">＋</button><button data-v="out" aria-label="縮小">−</button></div>
+  </div>
+  <label id="seebox">透かす<input id="see" type="range" min="0" max="100" value="0" aria-label="筋肉を透かす度合い"></label>
+  <div id="cap" role="status" hidden></div>
+  <div id="player" hidden><div id="marks"></div><div class="row"><button id="pp" data-pl="pp">▶</button><input id="bar2" type="range" min="0" max="1000" value="0" aria-label="再生位置"><select id="rates" aria-label="速さ"></select><button id="xr" data-pl="xr" aria-pressed="true">透視</button></div></div>
+  <div id="scale" aria-hidden="true"><span></span><i></i></div>
+  <button id="undo" hidden>隠した部位を1つ戻す</button>
+</main>
+<aside id="sheet" aria-label="解説">
+  <button id="grip" aria-label="解説パネルの高さを変える"></button>
+  <header>
+    <h1>人体さわる<wbr>図鑑</h1>
+    <input id="q" type="search" placeholder="ふくらはぎ、肩甲骨、スクワット…" aria-label="名前で探す" autocomplete="off">
+  </header>
+  <nav id="secs" aria-label="メニュー"></nav>
+  <div id="body" tabindex="-1"></div>
+  <div id="dock" hidden></div>
+</aside>
+<script type="module" src="app.js"></script>
+</body></html>

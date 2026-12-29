@@ -1,0 +1,23 @@
+# id|名称|かな|分類|見かた・考え方|主な筋肉|補助の筋肉|種目|ストレッチ|見てほしい動き|注意
+first|スタートの1歩目が弱い|すたーと|走りの悩み|ブロックを押す力は、お尻ともも前が股関節と膝を同時に伸ばして生まれる。まず地面を長く強く押す力をつける。|glutmax vastlat vastmed vastint|bflong semimem gastromed gastrolat soleus|squat bulg hipthrust|hipflex glute|start|
+rise|加速で体がすぐ起きる|かそく|走りの悩み|前傾を保つには、お尻で後ろへ押し続ける力と、体幹で頭からかかとまでを一直線に保つ力が要る。顔を早く上げると体も起きやすい。|glutmax rectus transab extob|bflong semimem longiss soleus|hipthrust plank lunge|hipflex ankle|start|
+top|トップスピードが伸びない|とっぷすぴーど|走りの悩み|最高速度では、短い接地で大きな力を出すことが大切。振り上げた脚を素早く振り戻すお尻ともも裏、地面で弾む足首が鍵になる。|glutmax bflong semiten semimem|gastromed gastrolat soleus psoas addmag|nordic rdl hipthrust calf|swing ankle|sprint|
+fade|後半に失速する|しっそく|走りの悩み|疲れると腰が落ち、脚が後ろに流れやすい。体幹とお尻で腰の高さを保ち、力みを抜いて腕と脚のリズムを保つ。|glutmax glutmed bflong semimem|rectus transab longiss soleus|rdl plank balance|hipflex ham|sprint|
+knee|ももが上がらない|もも|走りの悩み|脚を前へ運ぶのは腸腰筋ともも前の大腿直筋。無理に高く上げるより、地面を押し切ったあと素早く前へ戻すことを意識する。|psoas iliacus rectfem|tfl sartorius addlong rectus|legraise lunge|hipflex swing|sprint|
+sink|接地で腰が落ちる・膝がつぶれる|せっち|走りの悩み|着地の衝撃を受け止めるもも前とふくらはぎ、骨盤の横ぶれを止める中殿筋の力が必要。足は体の近くへ下ろす。|vastlat vastmed vastint glutmed|soleus gastromed glutmin glutmax|bulg balance calf sideleg|quad ankle|sprint|
+arm|腕振りがうまくいかない|うでふり|走りの悩み|肘を後ろへ引くと、反動で前へ戻る。肩をすくめず、肩の後ろと広背筋で引く。|deltrear lats deltfront|teresmaj pecmid bicepslong trapmid|row rearraise pushup|chest side|sprint|
+strain|もも裏の肉離れを防ぎたい|にくばなれ|走りの悩み|肉離れは、脚を前に振り出して接地へ戻す局面で起こりやすい。もも裏が伸ばされながら強く働くため、伸ばされながら耐える力を鍛える。|bflong semiten semimem|glutmax addmag|nordic rdl hipthrust|swing ham|sprint|走っていて急に鋭い痛みが出たら中止し、整形外科へ。治る前の全力疾走は再発につながりやすい。
+shin|すねの内側が痛い(シンスプリントなど)|しんすぷりんと|走りの悩み|走る量や硬い路面、靴の変化が重なると、すねの内側に負担がたまりやすい。まず走る量を減らし、ふくらはぎと足裏の力をつける。|tibpost soleus|fdl fhl tibant abdhal|seatcalf towel balance|soleus calf|heelraise|1か所を押すと強く痛む、じっとしていても痛む、片足で跳べない場合は疲労骨折のこともある。走るのをやめて受診を。
+cramp|ふくらはぎがつりやすい|つる|走りの悩み|疲れ、汗による水分と塩分の不足、冷えなどが重なると起こりやすい。つったら、つま先を手前へゆっくり引いて伸ばす。|gastromed gastrolat soleus|tibant|calf seatcalf|calf soleus|heelraise|頻繁につる、片脚だけ腫れて痛む場合は受診を。
+neckstiff|肩がこる|かたこり|からだの悩み|頭や腕の重さを支え続ける僧帽筋上部や肩甲挙筋が張りやすい。同じ姿勢を続けず、肩甲骨を動かす。|trapup levscap|rhomboid trapmid splenius|row facepull shrug|neck chest|armraise|腕のしびれ、力の入りにくさ、胸の痛みを伴う場合は受診を。
+lowback|腰が張る|ようつう|からだの悩み|長く座ると股関節の前が縮み、腰の筋肉に負担がかかりやすい。股関節を動かし、お腹とお尻で支える。|longiss iliocost multifidus ql|psoas transab glutmax|drawin birddog hipthrust|hipflex back glute|trunk|足のしびれや力の入りにくさ、発熱、安静でも強い痛み、排尿・排便の異常があるときは、すぐ受診を。
+kneepain|膝の前が気になる|ひざ|からだの悩み|膝だけでなく、お尻の力や足首の硬さも膝への負担に関わる。痛みのない範囲で太ももとお尻を鍛える。|vastmed vastlat glutmed|rectfem glutmax tfl|clam bulg sideleg|quad calf|squat|腫れ、引っかかり、急に力が抜ける感じ、体重をかけられない痛みがあれば受診を。
+hunch|猫背が気になる|ねこぜ|からだの悩み|胸の前が縮み、背中が伸ばされた姿勢が続いている状態。胸をゆるめ、肩甲骨を寄せる筋肉を使う。|rhomboid trapmid traplow|deltrear longiss deepneck|row facepull chintuck|chest back|armraise|
+stairs|階段がつらい|かいだん|からだの悩み|体を持ち上げるもも前とお尻、つま先で押すふくらはぎを使う。まず椅子からの立ち上がりをゆっくり行う。|vastlat vastmed vastint glutmax|glutmed soleus psoas|squat lunge calf|quad glute|squat|急に息切れが強くなった、胸が苦しい場合は、すぐ受診を。
+stiffankle|足首が硬くてしゃがめない|あしくび|からだの悩み|しゃがむと、ふくらはぎの深い層にあるヒラメ筋が伸ばされる。膝を曲げた姿勢で伸ばすのが近道。|soleus gastromed gastrolat|tibpost tibant|seatcalf toeraise|soleus calf shin|squat|
+stiffhip|股関節が硬い|こかんせつ|からだの悩み|前、内もも、お尻、もも裏の4方向を分けてゆるめると、どこが硬いかがわかる。|psoas iliacus addlong addmag|glutmax piriformis bflong semimem|lunge clam|hipflex adductor glute ham|hip|
+buttup|お尻を引き上げたい|おしり|つくりたい体|大殿筋は股関節を伸ばすと働く。中殿筋も一緒に鍛えると、横の丸みが出る。|glutmax glutmed|glutmin bflong semimem|hipthrust bulg clam|glute hipflex|hip|
+abs|お腹を引き締めたい|おなか|つくりたい体|腹筋を鍛えると支える力がつく。脂肪だけを部分的に落とすことは難しいため、食事と全身の運動を組み合わせる。|rectus extob intob transab|psoas ql|crunch plank twist|back side|twist|
+chestup|胸板を厚くしたい|むないた|つくりたい体|押す運動を、角度を変えて行う。上部は斜め上、中部は正面、下部は斜め下へ押す。|pecup pecmid peclow|deltfront triclong triclat|bench incline pushup|chest|pushing|
+backwide|背中を広く見せたい|せなか|つくりたい体|上から引くと広背筋、前から引くと僧帽筋や菱形筋がよく働く。|lats teresmaj|trapmid traplow rhomboid deltrear|pullup row|side|armraise|
+armtone|二の腕を引き締めたい|にのうで|つくりたい体|二の腕の後ろは上腕三頭筋。腕を伸ばしきる運動で働く。|triclong triclat tricmed|anconeus bicepslong|pressdown pushup dip|triceps|elbow|
